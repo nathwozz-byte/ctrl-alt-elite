@@ -1,0 +1,6 @@
+vendor_id,name,food_type,pitch_location
+1,Tokyo Kitchen,Japanese,East Field
+2,Buddha Bowls,Vegan,Food Court
+3,Smoke and Grain,BBQ,Main Stage
+# unused boundary testing rows
+# 4,  Acme Tacos  ,  Mexican  ,  South Gate
